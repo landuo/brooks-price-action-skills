@@ -1,0 +1,6 @@
+interface:
+  display_name: "布鲁克斯股票价格行为计划"
+  short_description: "用价格行为流程分析股票买点、止损、目标和风险回报"
+  default_prompt: "使用 $brooks-price-action-stock-plan 分析一只股票的日线，给出盘面背景、买点、止损、目标和风险回报。"
+policy:
+  allow_implicit_invocation: true
